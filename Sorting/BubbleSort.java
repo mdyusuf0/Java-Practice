@@ -1,31 +1,23 @@
 class BubbleSort{
-	
-	public static void printarray(int[] array){
-		for(int i=0;i<array.length;i++){
-			System.out.print(array[i]+ " ");
-	}
-		System.out.println();
-	}
-public static void main(String...args)
-{
-int[] array = {5,8,3,1,9,2};
-for(int i=0; i<array.length-1;i++)
-{
-	for(int j =0; j <array.length-i-1;j++){
-		//swap
-		if(array[j]>array[j+1])
-		{
-		int tmp = array[j];
-		array[j]=array[j+1];
-		array[j+1]=tmp;
-		
-		}
-	
-	}
-}
-System.out.println("Sorted Array");
-printarray(array);
 
-
+static void printarr(int[] arr){
+   for(int i=0; i<arr.length;i++){
+   System.out.print(arr[i]+ " ");
+   }
 }
+public static void main(String...a){
+    int[] arr= {3,7,4,8};
+    for (int i=0;i<arr.length-1;i++){
+	for(int j=1; j<arr.length-1-i;j++){
+	   if(arr[j]>arr[j+1]){
+	   //swap
+	   int temp = arr[j];
+	   arr[j]= arr[j+1];
+	   arr[j+1] = temp;
+	    }
+	  }
+ 	}
+  BubbleSort sort = new BubbleSort();
+  sort.printarr(arr);
+    }
 }

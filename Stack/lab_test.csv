@@ -1,0 +1,2 @@
+hospitalId,patientId,organism,antibiotics
+64a111111111111111111111,64b222222222222222222222,E.coli,"[{""name"":""Ciprofloxacin"",""result"":""Resistant""},{""name"":""Amoxicillin"",""result"":""Resistant""}]"

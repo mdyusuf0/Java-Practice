@@ -1,4 +1,4 @@
-import java.util.Scanner;
+
 
 // if using recursion take,three variable a,b, n, Do sum of last two prev numbers....
 // if using loop 

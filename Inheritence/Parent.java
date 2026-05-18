@@ -1,5 +1,6 @@
-
-final class Parent{
+//u cant extend final classs
+//final class Parent{
+ class Parent{
 void show(){
 System.out.print("Anything");
 }
